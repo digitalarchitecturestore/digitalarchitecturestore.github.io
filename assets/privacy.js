@@ -74,6 +74,11 @@
       (window.clarity.q = window.clarity.q || []).push(arguments);
     };
 
+    window.clarity('consentv2', {
+      ad_Storage: 'denied',
+      analytics_Storage: 'granted'
+    });
+
     var clarity = document.createElement('script');
     clarity.async = true;
     clarity.src = 'https://www.clarity.ms/tag/zkbjopify3';
@@ -360,6 +365,13 @@
           ad_user_data: 'denied',
           ad_personalization: 'denied'
         });
+
+        if (typeof window.clarity === 'function') {
+          window.clarity('consentv2', {
+            ad_Storage: 'denied',
+            analytics_Storage: 'denied'
+          });
+        }
 
         clearAnalyticsCookies();
 
