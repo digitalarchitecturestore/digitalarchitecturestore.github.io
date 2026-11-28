@@ -158,6 +158,8 @@
       }
 
       .privacy-panel a {
+        text-decoration: underline;
+        text-underline-offset: 3px;
         color: #84d3ff;
       }
 
