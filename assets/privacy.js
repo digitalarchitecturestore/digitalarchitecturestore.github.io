@@ -431,6 +431,10 @@
 
       thumbnail.alt = frame.title || 'YouTube video';
       thumbnail.loading = 'lazy';
+      if (frame.getAttribute('data-video-thumbnail') === null || frame.getAttribute('data-video-thumbnail') === '') {
+        thumbnail.width = 1000;
+        thumbnail.height = 563;
+      }
 
       var overlay = document.createElement('div');
       overlay.className = 'privacy-video-overlay';
