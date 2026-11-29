@@ -434,6 +434,8 @@
       if (frame.getAttribute('data-video-thumbnail') === null || frame.getAttribute('data-video-thumbnail') === '') {
         thumbnail.width = 1000;
         thumbnail.height = 563;
+        thumbnail.srcset = "/assets/spysat-720.webp 720w, /assets/spysat.webp 1000w";
+        thumbnail.sizes = "(max-width: 1218px) 92vw, 1120px";
       }
 
       var overlay = document.createElement('div');
