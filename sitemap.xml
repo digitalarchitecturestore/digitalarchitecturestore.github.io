@@ -1,37 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-    <!-- Homepage - English -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://digitalarchitecturestore.github.io/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://digitalarchitecturestore.github.io/" />
         <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digitalarchitecturestore.github.io/pt/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://digitalarchitecturestore.github.io/de/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalarchitecturestore.github.io/" />
     </url>
-
-    <!-- Homepage - Portuguese -->
     <url>
         <loc>https://digitalarchitecturestore.github.io/pt/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://digitalarchitecturestore.github.io/" />
         <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digitalarchitecturestore.github.io/pt/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://digitalarchitecturestore.github.io/de/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalarchitecturestore.github.io/" />
     </url>
-
-    <!-- SpySat II - English -->
+    <url>
+        <loc>https://digitalarchitecturestore.github.io/de/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://digitalarchitecturestore.github.io/" />
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digitalarchitecturestore.github.io/pt/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://digitalarchitecturestore.github.io/de/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalarchitecturestore.github.io/" />
+    </url>
     <url>
         <loc>https://digitalarchitecturestore.github.io/products/spysat-ii/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://digitalarchitecturestore.github.io/products/spysat-ii/" />
         <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digitalarchitecturestore.github.io/pt/products/spysat-ii/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://digitalarchitecturestore.github.io/de/products/spysat-ii/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalarchitecturestore.github.io/products/spysat-ii/" />
     </url>
-
-    <!-- SpySat II - Portuguese -->
     <url>
         <loc>https://digitalarchitecturestore.github.io/pt/products/spysat-ii/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://digitalarchitecturestore.github.io/products/spysat-ii/" />
         <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digitalarchitecturestore.github.io/pt/products/spysat-ii/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://digitalarchitecturestore.github.io/de/products/spysat-ii/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalarchitecturestore.github.io/products/spysat-ii/" />
     </url>
-
+    <url>
+        <loc>https://digitalarchitecturestore.github.io/de/products/spysat-ii/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://digitalarchitecturestore.github.io/products/spysat-ii/" />
+        <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digitalarchitecturestore.github.io/pt/products/spysat-ii/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://digitalarchitecturestore.github.io/de/products/spysat-ii/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://digitalarchitecturestore.github.io/products/spysat-ii/" />
+    </url>
 </urlset>

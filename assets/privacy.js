@@ -9,7 +9,18 @@
     consent = localStorage.getItem(key);
   } catch (e) {}
 
-  var text = pt ? {
+  var de = document.documentElement.lang.toLowerCase().indexOf('de') === 0;
+
+  var text = de ? {
+    title: 'Datenschutz und Cookies',
+    description: 'Mit Ihrer Einwilligung verwenden wir Google Tag Manager (der Google Analytics ausführen kann) und Microsoft Clarity, um Besuche zu messen und die Nutzung der Website zu verstehen. Diese Dienste können Cookies verwenden und Nutzungsdaten einschließlich Interaktionen mit der Website erfassen. Daten können außerhalb Ihres Landes verarbeitet werden. Ihre Auswahl wird in diesem Browser gespeichert und kann unter „Datenschutz und Cookies“ geändert werden.',
+    accept: 'Analyse akzeptieren',
+    reject: 'Analyse ablehnen',
+    manage: 'Datenschutz und Cookies',
+    contact: 'Für Auskünfte oder zur Ausübung Ihrer Rechte kontaktieren Sie uns unter:',
+    video: 'Video abspielen',
+    videoInfo: 'Beim Abspielen wird eine Verbindung zu YouTube hergestellt. Dabei können Nutzungsdaten erfasst werden.'
+  } : pt ? {
     title: 'Privacidade e cookies',
     description: 'Com sua autorização, usamos Google Tag Manager (que pode executar Google Analytics) e Microsoft Clarity para medir visitas e entender o uso do site. Essas ferramentas podem usar cookies e coletar dados de navegação, inclusive interações com a página. Dados podem ser tratados fora do Brasil. Sua escolha fica salva neste navegador e pode ser alterada em “Privacidade e cookies”.',
     accept: 'Aceitar análise',
